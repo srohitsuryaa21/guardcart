@@ -1,3 +1,5 @@
+<img src="public/logo.svg" width="76" height="76" alt="">
+
 # GuardCart
 
 Two sleeping bags at $89 each. Both clear the $100 item limit. Together they break the shopper’s $150 budget.

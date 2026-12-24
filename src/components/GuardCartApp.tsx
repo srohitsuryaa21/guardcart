@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { PayPalProvider } from "@paypal/react-paypal-js/sdk-v6";
 import { DEFAULT_MANDATE, MandateSchema, type Cart, type Mandate } from "@/lib/mandate";
@@ -171,7 +172,7 @@ export function GuardCartApp() {
     <div className="min-h-screen bg-slate-50">
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white/85 backdrop-blur">
         <div className="mx-auto flex max-w-[1400px] items-center gap-3 px-4 py-3">
-          <div className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-[#003087] to-[#0070e0] text-lg text-white shadow-sm">🛡️</div>
+          <Image src="/logo.svg" alt="" width={36} height={36} />
           <div className="min-w-0">
             <h1 className="text-base font-semibold leading-tight text-slate-900">GuardCart</h1>
             <p className="truncate text-xs text-slate-500">An AI shopper that spends only within your rules, and only after you approve in PayPal.</p>
